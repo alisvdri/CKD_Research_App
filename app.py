@@ -74,62 +74,172 @@ PERSIAN_OPTIONS = {
 st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    color-scheme: dark;
+}
 html, body, [class*="css"], button, input, textarea, select {
     font-family: 'Vazirmatn', sans-serif !important;
 }
 .stApp {
     background:
-      radial-gradient(circle at 8% 2%, rgba(32, 201, 180, .12), transparent 25%),
-      linear-gradient(135deg, #f3f8fb 0%, #edf4f8 55%, #f7fbfc 100%);
-    color: #173247;
+      radial-gradient(ellipse at 12% 0%, rgba(13,148,136,.17), transparent 34%),
+      radial-gradient(ellipse at 92% 10%, rgba(38,91,130,.18), transparent 32%),
+      linear-gradient(145deg, #07111d 0%, #0b1927 52%, #0d1d2b 100%);
+    color: #e6f0f5;
 }
-.block-container {max-width: 1180px; padding-top: 1.5rem; padding-bottom: 3rem;}
+[data-testid="stHeader"] {
+    background: rgba(7,17,29,.82);
+}
+.block-container {
+    max-width: 1180px;
+    padding-top: 1.6rem;
+    padding-bottom: 3rem;
+}
 .hero {
-    background: linear-gradient(115deg, #102d46 0%, #174d63 58%, #087f82 100%);
-    border: 1px solid rgba(255,255,255,.14);
-    border-radius: 24px; padding: 28px 30px; color: white;
-    box-shadow: 0 16px 38px rgba(16,45,70,.16);
+    background: linear-gradient(115deg, #0b2031 0%, #10394a 58%, #075e61 100%);
+    border: 1px solid rgba(115,210,205,.20);
+    border-radius: 24px;
+    padding: 30px;
+    color: #f4fbff;
+    box-shadow: 0 18px 48px rgba(0,0,0,.30);
     margin-bottom: 22px;
 }
-.hero h1 {font-size: 30px; font-weight: 800; margin: 0 0 8px 0; color: #fff;}
-.hero p {font-size: 14px; color: #d7eef1; margin: 0; line-height: 2;}
+.hero h1 {
+    font-size: 30px;
+    font-weight: 800;
+    margin: 0 0 8px 0;
+    color: #f4fbff;
+}
+.hero p {
+    font-size: 14px;
+    color: #c1d9e3;
+    margin: 0;
+    line-height: 2;
+}
 .hero-tag {
-    display:inline-block; margin-top:14px; padding:6px 12px;
-    border-radius:30px; background:rgba(255,255,255,.13);
-    color:#e7ffff; font-size:12px;
+    display:inline-block;
+    margin-top:14px;
+    padding:6px 12px;
+    border-radius:30px;
+    background:rgba(134,220,211,.12);
+    border:1px solid rgba(134,220,211,.18);
+    color:#b9f1e8;
+    font-size:12px;
 }
-.section-title {font-size:19px; font-weight:800; color:#12374d; margin: 12px 0 4px;}
-.section-sub {font-size:12px; color:#668092; margin-bottom:14px;}
+.section-title {
+    font-size:19px;
+    font-weight:800;
+    color:#e4f2f7;
+    margin: 18px 0 5px;
+}
+.section-sub {
+    font-size:12px;
+    color:#91aab9;
+    margin-bottom:14px;
+}
 div[data-testid="stForm"] {
-    background: rgba(255,255,255,.88); border:1px solid #dce8ee;
-    border-radius:20px; padding:20px 20px 12px;
-    box-shadow:0 10px 28px rgba(23,65,84,.06);
+    background: linear-gradient(145deg, rgba(17,38,55,.96), rgba(13,31,46,.96));
+    border:1px solid #294455;
+    border-radius:20px;
+    padding:20px 20px 12px;
+    box-shadow:0 12px 32px rgba(0,0,0,.22);
 }
-div[data-testid="stTextInput"] label, div[data-testid="stNumberInput"] label,
-div[data-testid="stSelectbox"] label {font-size:13px; font-weight:600; color:#31566b;}
-.stNumberInput input, .stSelectbox div[data-baseweb="select"] > div {
-    border-radius:11px !important; background:#fbfdfe !important;
+div[data-testid="stTextInput"] label,
+div[data-testid="stNumberInput"] label,
+div[data-testid="stSelectbox"] label {
+    font-size:13px;
+    font-weight:600;
+    color:#c2d6e0;
 }
-.stButton > button, div[data-testid="stFormSubmitButton"] > button {
-    background:linear-gradient(100deg,#087f82,#16a6a0); color:white;
-    border:0; border-radius:12px; padding: .72rem 1.4rem;
-    font-weight:700; box-shadow:0 7px 18px rgba(8,127,130,.20);
+.stNumberInput input,
+.stTextInput input,
+.stSelectbox div[data-baseweb="select"] > div {
+    border-radius:11px !important;
+    background:#102536 !important;
+    color:#edf7fb !important;
+    border-color:#345366 !important;
 }
-.stButton > button:hover, div[data-testid="stFormSubmitButton"] > button:hover {
-    color:white; border:0; filter:brightness(1.05);
+div[data-baseweb="popover"],
+div[data-baseweb="menu"] {
+    background:#102536 !important;
+    color:#edf7fb !important;
+}
+div[role="listbox"] {
+    background:#102536 !important;
+}
+.stButton > button,
+div[data-testid="stFormSubmitButton"] > button {
+    background:linear-gradient(100deg,#087f82,#16a6a0);
+    color:white;
+    border:1px solid rgba(126,235,222,.18);
+    border-radius:12px;
+    padding:.72rem 1.4rem;
+    font-weight:700;
+    box-shadow:0 8px 22px rgba(8,127,130,.22);
+}
+.stButton > button:hover,
+div[data-testid="stFormSubmitButton"] > button:hover {
+    color:white;
+    border:1px solid #53c9bd;
+    filter:brightness(1.08);
 }
 .result-card {
-    background:white; border:1px solid #dce9ed; border-radius:18px;
-    padding:20px; box-shadow:0 8px 22px rgba(23,65,84,.06);
+    background:linear-gradient(145deg,#122b3d,#102536);
+    border:1px solid #2b4a5d;
+    border-radius:18px;
+    padding:20px;
+    box-shadow:0 10px 28px rgba(0,0,0,.22);
     min-height:170px;
 }
-.result-card h3 {color:#31566b; font-size:15px; margin:0 0 12px;}
-.result-label {font-size:12px;color:#77909e;}
-.result-value {font-size:23px;font-weight:800;color:#12374d;margin:5px 0;}
-.result-good {color:#087f72;}
-.result-warn {color:#b45b36;}
-.metric-note {font-size:11px;color:#6b8491;line-height:1.9;}
-.stAlert {border-radius:14px;}
+.result-card h3 {
+    color:#c7e4eb;
+    font-size:15px;
+    margin:0 0 12px;
+}
+.result-label {
+    font-size:12px;
+    color:#91adbc;
+}
+.result-value {
+    font-size:23px;
+    font-weight:800;
+    color:#effaff;
+    margin:5px 0;
+}
+.result-good {color:#64d6b1;}
+.result-warn {color:#ffb38f;}
+.metric-note {
+    font-size:11px;
+    color:#9bb4c1;
+    line-height:1.9;
+}
+[data-testid="stMetric"] {
+    background:#122b3d;
+    border:1px solid #2b4a5d;
+    border-radius:14px;
+    padding:12px 14px;
+}
+[data-testid="stMetricLabel"] {
+    color:#a9c1cd !important;
+}
+[data-testid="stMetricValue"] {
+    color:#e9f8fc !important;
+}
+.stAlert {
+    border-radius:14px;
+    background:#142c3c;
+    color:#e6f0f5;
+}
+.stProgress > div > div {
+    background:linear-gradient(90deg,#0d9488,#55c9b8);
+}
+.stCaption, [data-testid="stCaptionContainer"] {
+    color:#8fa9b7 !important;
+}
+hr {
+    border-color:#294455;
+}
 footer {visibility:hidden;}
 #MainMenu {visibility:hidden;}
 </style>
